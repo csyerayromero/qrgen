@@ -1,0 +1,10 @@
+[package]
+name = "qrgen"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+qrcode = "0.14"
+image = "0.25"
+anyhow = "1.0"
+
